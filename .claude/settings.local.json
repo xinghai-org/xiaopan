@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where:*)",
+      "Bash(D:/conda/Scripts/python.exe -c:*)",
+      "Bash(/d/conda/python:*)",
+      "Bash(python:*)"
+    ]
+  }
+}
